@@ -13,4 +13,4 @@ Camada responsável pelo armazenamento dos dados. Mantém dados no banco de dado
 Camada responsável pela apresentação de dados para o usuário
 
 ## Barramento
-O barramento utilizado atualmente é baseado em eventos, funcionando com um servidor publish-subscribe RabbitMQ.
+O barramento para a comunicação entre os módulos utilizado atualmente é baseado em eventos, funcionando com um servidor publish-subscribe RabbitMQ.
