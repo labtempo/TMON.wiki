@@ -11,3 +11,6 @@ Camada responsável pelo armazenamento dos dados. Mantém dados no banco de dado
 
 ## Camada de apresentação
 Camada responsável pela apresentação de dados para o usuário
+
+## Barramento
+O barramento utilizado atualmente é baseado em eventos, funcionando com um servidor publish-subscribe RabbitMQ.
