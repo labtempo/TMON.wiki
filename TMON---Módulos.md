@@ -1,9 +1,11 @@
 # Módulos
 
-## Camada de Aplicação
+##Agentes Externos
 ### Collector
-O Collector(coletor) tem a finalidade de receber e enviar para o armazenamento os dados oriundos de captura dos sensores. 
+O Collector(coletor) é um agente externo a aplicação. Ele tem a finalidade de receber de ficar alocado no terminal, como um processo ativo do sistema operacional, recenbendo os dados da RSSF, armazenando os dados oriundos de captura e convertando os dados para serem utilizados dentro do sistema. O coletor converte os dados e envia para a aplicação, especificamente o SensorNet.
 
+
+## Camada de Aplicação
 ### SensorNet
 É o módulo responsável por fazer a interface com a rede sem fio dentro da aplicação. É o módulo o qual recebe os dados do coletor(agente externo) e armazena-os no banco de dados. O SensorNet também é o responsável por conhecer o status da RSSF.
 
