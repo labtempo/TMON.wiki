@@ -1,5 +1,3 @@
-#SensorNet Daemon
-
 ##Funcionalidades
 
 1. Armazena dados no banco de dados
