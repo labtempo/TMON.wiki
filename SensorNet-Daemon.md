@@ -4,4 +4,4 @@
 2. Checa atividade do nó(checkMotesInactive())
 
 ##Comunicação
-Se comunica através de eventos
+Se comunica através de eventos, via RabbitMQ.
