@@ -4,8 +4,10 @@
 2. Dispara evento de uma medida recebida
 
 ####Mecanismo B - setado via main()
-1. ***Checa atividade do nó a cada 60 segundos** - checkMotesInactive()
-2. Dispare evento de nó inativo
+1. **\*Checa atividade do nó a cada 60 segundos** - checkMotesInactive()
+1.1. Dispare evento de nó inativo
+3. Salva a média de temperatura entre os motes - averageSave()
+
 
 
 ##Comunicação
