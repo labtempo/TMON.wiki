@@ -7,11 +7,11 @@
 1. **\*Checa atividade do nó a cada 60 segundos** - checkMotesInactive()
  1. Checa os motes no banco
  2. Checa status do sistema
- 1. Dispara evento de nó:
+ 3. Dispara evento de nó:
    1. Inativo, caso houver um inativo
    2. Voltou a rede
-   1. Bateria baixa
-1. Salva a média de temperatura entre os motes - averageSave()
+   3. Bateria baixa
+2. Salva a média de temperatura entre os motes - averageSave()
 
 
 
