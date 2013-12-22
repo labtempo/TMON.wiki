@@ -8,9 +8,9 @@
  1. Checa os motes no banco
  2. checa status do sistema
  3. Dispara evento de nó:
-   1. inativo, caso houver um inativo
-   2. voltou a rede
-   3. bateria baixa
+   a. inativo, caso houver um inativo
+   b. voltou a rede
+   c. bateria baixa
 3. Salva a média de temperatura entre os motes - averageSave()
 
 
