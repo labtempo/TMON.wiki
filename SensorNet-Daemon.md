@@ -4,7 +4,7 @@
 2. Dispara evento de uma medida recebida
 
 ####Mecanismo B - setado via main()
-1. **Checa atividade do nó(checkMotesInactive()) a cada 60 segundos**
+1. ***Checa atividade do nó a cada 60 segundos** - checkMotesInactive()
 2. Dispare evento de nó inativo
 
 
