@@ -5,7 +5,8 @@
 
 ####Mecanismo B - setado via main()
 1. **\*Checa atividade do nó a cada 60 segundos** - checkMotesInactive()
- 1. Dispara evento de nó inativo
+ 1. Checa os motes no banco
+ 2. Dispara evento de nó inativo(caso houver um inativo)
 3. Salva a média de temperatura entre os motes - averageSave()
 
 
