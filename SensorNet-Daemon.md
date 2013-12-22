@@ -5,8 +5,8 @@
 
 ####Mecanismo B - setado via main()
 1. **\*Checa atividade do nó a cada 60 segundos** - checkMotesInactive()
- 1. Checa os motes no banco
- 2. Checa status do sistema
+ 1. Busca todos os motes no banco
+ 2. Busca status do sistema
  3. Dispara evento de nó:
      1. Inativo, caso houver um inativo
      2. Voltou a rede, caso estava inativo
