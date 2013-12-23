@@ -7,7 +7,7 @@
 1. **\*Checa atividade do nó a cada 60 segundos** - checkMotesInactive()
  1. Busca todos os motes no banco
  1. Busca status do sistema
- 1. Dispara evento de nó:
+ 1. Dispara eventos de nó:
      1. Inativo, caso houver um inativo
      1. Voltou a rede, caso estava inativo
      1. Bateria baixa
