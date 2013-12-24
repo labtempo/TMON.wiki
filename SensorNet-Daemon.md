@@ -13,6 +13,7 @@
      1. Bateria baixa
      1. Nó sem amostras(exception)
 1. Salva a média de temperatura entre os motes - averageSave()
+
 ##Persistência
 O SensorNet tem acesso ao banco de dados através dos seguintes modelos:
 1. Sample
