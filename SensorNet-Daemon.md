@@ -16,6 +16,7 @@
 
 ##Persistência
 O SensorNet tem acesso ao banco de dados através dos seguintes modelos:
+
 1. Sample
 1. Mote
 1. SystemStatus
