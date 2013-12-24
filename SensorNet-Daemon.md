@@ -29,7 +29,9 @@ Se comunica através de eventos, via RabbitMQ.
 
 ####Entrada
 Exchage: readings
+
 Tipo: fanout
+
 Exclusivo: sim
 
 ####Saída
