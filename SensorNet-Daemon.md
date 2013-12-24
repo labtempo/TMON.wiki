@@ -34,6 +34,8 @@ Se comunica através de eventos, via RabbitMQ.
 
 **Exclusivo**: _sim_
 
+**Função de processamento**: `callback()`
+
 ####Saída
 **Exchage**: *mote_status*
 
