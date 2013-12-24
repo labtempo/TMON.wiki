@@ -26,3 +26,11 @@ Os modelos estão em SensornetMonitor.models
 
 ##Comunicação
 Se comunica através de eventos, via RabbitMQ.
+
+####Entrada
+Exchage: readings
+Tipo: fanout
+Exclusivo: sim
+
+####Saída
+Publicações realizadas pela função publish do Shared.py
