@@ -35,4 +35,10 @@ Se comunica através de eventos, via RabbitMQ.
 **Exclusivo**: _sim_
 
 ####Saída
+**Exchage**: _mote_status_
+
+**Tipo**: _fanout_
+
+**Routing Key**: _''_
+
 Publicações realizadas pela função `publish()` do `Shared.py`
