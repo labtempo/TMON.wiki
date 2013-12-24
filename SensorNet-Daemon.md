@@ -35,4 +35,4 @@ Se comunica através de eventos, via RabbitMQ.
 **Exclusivo**: _sim_
 
 ####Saída
-Publicações realizadas pela função publish do `Shared.py`
+Publicações realizadas pela função `publish()` do `Shared.py`
