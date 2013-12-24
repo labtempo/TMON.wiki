@@ -28,11 +28,11 @@ Os modelos estão em SensornetMonitor.models
 Se comunica através de eventos, via RabbitMQ.
 
 ####Entrada
-Exchage: readings
+**Exchage**: _readings_
 
-Tipo: fanout
+**Tipo**: _fanout_
 
-Exclusivo: sim
+**Exclusivo**: _sim_
 
 ####Saída
-Publicações realizadas pela função publish do Shared.py
+Publicações realizadas pela função publish do 'Shared.py'
