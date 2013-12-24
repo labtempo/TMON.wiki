@@ -35,7 +35,7 @@ Se comunica através de eventos, via RabbitMQ.
 **Exclusivo**: _sim_
 
 ####Saída
-**Exchage**: _\mote_status\_
+**Exchage**: _mote___status_
 
 **Tipo**: _fanout_
 
