@@ -1,5 +1,5 @@
 ##Agentes Externos
-### Collector
+### [Collector]
 O Collector(coletor) é um agente externo a aplicação. Ele tem a finalidade de ficar alocado fora da aplicação, como um processo ativo do sistema operacional, recebendo e armazenando os dados da RSSF, dados oriundos de captura dos sensores, e convertendo os mesmos para serem utilizados dentro do sistema. O coletor converte os dados e envia-os para a aplicação, especificamente para o SensorNet.
 
 
