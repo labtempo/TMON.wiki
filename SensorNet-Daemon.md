@@ -1,6 +1,6 @@
 ##Funcionalidades
 ####Mecanismo A - disparado em `callback()`
-1. Armazena dados recebidos do Collector no banco de dados
+1. Armazena dados recebidos do [Collector](Collector) no banco de dados
 1. Dispara evento de uma medida recebida
 
 ####Mecanismo B - setado via `main()`
