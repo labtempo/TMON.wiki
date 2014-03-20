@@ -44,3 +44,6 @@ Se comunica através de eventos, via RabbitMQ.
 **Routing Key**: _''_
 
 Publicações realizadas pela função `publish()` do `Shared.py`
+
+##Observações
+1. Nós roteadores são múltiplos de 10
