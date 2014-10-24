@@ -1,3 +1,5 @@
+Antes de Rodar a aplicação baixe o rabbitmq, o django e o postgres(fazendo o backup do banco de dados deste).
+
 #
 ##Passos para instalação do ambiente TinyOs
 :
