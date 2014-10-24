@@ -3,11 +3,16 @@ Antes de Rodar a aplicação baixe o rabbitmq, o django e o postgres(fazendo o b
 #
 ##Passos para instalação do ambiente TinyOs
 :
-* Adicionar a fonte de repositórios deb http://tinyos.stanford.edu/tinyos/dists/ubuntu natty main no arquivo  de fontes /etc/apt/sources.list
+* Adicionar a fonte de repositórios 
+   deb http://tinyos.stanford.edu/tinyos/dists/ubuntu natty main
+   deb http://tinyos.stanford.edu/tinyos/dists/ubuntu lucid main
+   deb http://tinyos.stanford.edu/tinyos/dists/ubuntu maverick main
+no arquivo  de fontes /etc/apt/sources.list
 * Atualizar as listas do repositório sudo apt-get update
 * Instalar os pacotes de compilação essenciais sudo apt-get install build-essential autoconf
 * Instalar os pacotes de compilação essenciais do python sudo apt-get install python-dev
 * Instalar o tinyos-2.1.2 digitando o comando sudo apt-get install tinyos-2.1.2
+* Instalar o Subversion digitando sudo apt-get install subversion
 * Altere as variáveis de ambiente. Abra o arquivo pelo comando sudo gedit ~/.bashrc, e adicione as seguintes linhas:  
 
      export TOSROOT=/opt/tinyos-2.1.2
@@ -58,4 +63,3 @@ $python Sensornet.py
 
 Rodando Servidor 
 $python manage.py runserver
-
