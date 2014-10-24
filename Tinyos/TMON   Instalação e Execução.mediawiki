@@ -1,4 +1,3 @@
-
 #
 ##Passos para instalação do ambiente TinyOs
 :
