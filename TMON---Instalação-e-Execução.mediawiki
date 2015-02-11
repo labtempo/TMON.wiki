@@ -50,6 +50,9 @@ no arquivo  de fontes /etc/apt/sources.list
 
 
 #Rodar TMON
+
+Copiar o arquivo /opt/tinyos-2.1.2/tos/sensorboards/mda100/cb/TempImplP.nc para /opt/tinyos-2.1.2/tos/sensorboards/mda100/
+
 Coletor ligado ao nó 0 (Zero)
 Caminho: 
 ~/workspace/Thermal_Management/SmartSystemMonitor
