@@ -49,13 +49,15 @@ no arquivo  de fontes /etc/apt/sources.list
 ****               , onde 0 - entrada e  1 -  saída .
 
 
-#Rodar TMON
+#Instalar aplicação embarcada do TMON no sensor
 
 Copiar o arquivo /opt/tinyos-2.1.2/tos/sensorboards/mda100/cb/TempImplP.nc para /opt/tinyos-2.1.2/tos/sensorboards/mda100/
 
 Baixar o arquivo TMON-master.zip do repositório do TMON no Github e descompactá-lo em alguma pasta.
 
-Entrar na pasta TMON-master/EmbeddedTMON/trunk/src e executar o comando make iris install,0 mib520,/dev/ttyUSB0
+Entrar na pasta TMON-master/EmbeddedTMON/trunk/src e executar o comando make iris install,0 mib520,/dev/ttyUSB0. 0 é o ID do sensor, mude para cada sensor. troque iris por micaz dependendo do sensor. 
+
+Instalar o postgres.
 
 Coletor ligado ao nó 0 (Zero)
 Caminho: 
