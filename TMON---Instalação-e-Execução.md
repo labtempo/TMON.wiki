@@ -21,7 +21,8 @@ no arquivo  de fontes /etc/apt/sources.list
      export MAKERULES=$TOSROOT/support/make/Makerules
      export PYTHONPATH=$TOSROOT/support/sdk/python:$PYTHONPATH
 
-* Dê o comando source ~/.bashrc para carregar as alterações
+* Dê o comando para carregar as alterações
+  `$source ~/.bashrc`
 * Altere as permissões de acesso ao diretório do TinyOs digitando o comando: sudo chown -R <usuario:usuario> /opt/tinyos-2.1.2
 * Vá ao diretório pelo comando cd /opt/tinyos-2.1.2/tos/lib/tosboot e compile o tosboot para o iris digitando make iris e para o micaz digitando make micaz
 * Teste também o tossim: no diretório /opt/tinyos-2.1.2/apps/Blink/ execute make iris sim e make micaz sim.
