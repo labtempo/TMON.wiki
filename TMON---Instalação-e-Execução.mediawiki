@@ -53,6 +53,10 @@ no arquivo  de fontes /etc/apt/sources.list
 
 Copiar o arquivo /opt/tinyos-2.1.2/tos/sensorboards/mda100/cb/TempImplP.nc para /opt/tinyos-2.1.2/tos/sensorboards/mda100/
 
+Baixar o arquivo TMON-master.zip do repositório do TMON no Github e descompactá-lo em alguma pasta.
+
+Entrar na pasta TMON-master/EmbeddedTMON/trunk/src e executar o comando make iris install,0 mib520,/dev/ttyUSB0
+
 Coletor ligado ao nó 0 (Zero)
 Caminho: 
 ~/workspace/Thermal_Management/SmartSystemMonitor
