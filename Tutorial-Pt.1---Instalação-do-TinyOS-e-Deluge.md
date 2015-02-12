@@ -124,7 +124,7 @@ _____________________________________________________________________________
      *         iris corresponde a placa onde o sensor irá rodar;
 
 		*         0 são os sensores;
-			*             Por convenção, normalmente definiremos 0 como o coletor na base , múltiplos de 10 os roteadores e outros valores como os sensores em si.
+			*             Por convenção do laboratório,para maior facilidade de reconhecimento e organização, normalmente definiremos 0 como o coletor na base , múltiplos de 10 os roteadores e outros valores como os sensores em si.
 		*         Mib520 , é o tipo de base;
 		*         USB**0** , onde 0 - entrada e  1 -  saída .
 
