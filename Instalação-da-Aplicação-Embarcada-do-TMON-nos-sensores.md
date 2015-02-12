@@ -1,4 +1,6 @@
-###Instalar algum programa nos sensores:###
+#### _Recapitulando ..._ ####
+
+#####Instalar algum programa nos sensores:#####
 
 * Acessar a pasta onde está o programa desejado.
 	
