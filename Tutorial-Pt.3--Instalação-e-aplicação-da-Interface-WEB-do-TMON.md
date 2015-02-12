@@ -40,6 +40,10 @@
 	  
   `sudo easy_install psycopg2`
 
+* Ferramenta para administrar a base de dados
+
+  `sudo apt-get install pgadmin3`
+
 
 ` `
 ___
