@@ -53,6 +53,8 @@
     `ALTER USER postgres WITH PASSWORD 'sua_senha';`
 
     `\q`
+    
+    `sudo /etc/init.d/postgresql restart`
 
 * asdfa
 
