@@ -8,16 +8,20 @@
 
 
 * Instalar o servidor de eventos:
+
   `sudo apt-get install rabbitmq-server`
 
 
 * Instalar a API de interação em python com o servidor de eventos: 
+
  `sudo apt-get install python-pika`
 
 * Istalar o django com o comando
+
   sudo apt-get install python-django
 
 * Bibliotecas necessárias  para plotagem do grafo:
+
       sudo apt-get install libgv-python 
       sudo apt-get install graphviz-dev 
       sudo apt-get install python-pip
@@ -25,7 +29,8 @@
       sudo easy_install networkx
       sudo easy_install pygraphviz
 
-* Bibliotecas necessárias para conexão na base de dados:  
+* Bibliotecas necessárias para conexão na base de dados:
+  
   sudo apt-get install libpq-dev	  
   sudo easy_install psycopg2
 
