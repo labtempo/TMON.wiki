@@ -48,9 +48,11 @@
 
   * Setando a senha do usuário postgres (admin da base de dados)
 
-  `sudo -u postgres psql`
-  `ALTER USER postgres WITH PASSWORD 'sua_senha';`
-  `\q`
+    `sudo -u postgres psql`
+
+    `ALTER USER postgres WITH PASSWORD 'sua_senha';`
+
+    `\q`
 
 * asdfa
 
