@@ -44,8 +44,17 @@
 
   `sudo apt-get install pgadmin3`
 
+* Configurando a base de dados postgres
 
-` `
+  ** Setando a senha do usuário postgres (admin da base de dados)
+
+  `sudo -u postgres psql`
+  `ALTER USER postgres WITH PASSWORD 'sua_senha';`
+  `\q`
+
+* asdfa
+
+
 ___
 ##Inicialização da interface WEB##
 
