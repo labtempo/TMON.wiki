@@ -23,15 +23,21 @@
 * Bibliotecas necessárias  para plotagem do grafo:
 
       `sudo apt-get install libgv-python`
+
       `sudo apt-get install graphviz-dev` 
+
       `sudo apt-get install python-pip`
+
       `sudo apt-get install python-matplotlib`
+
       `sudo easy_install networkx`
+
       `sudo easy_install pygraphviz`
 
 * Bibliotecas necessárias para conexão na base de dados:
   
-  `sudo apt-get install libpq-dev`	  
+  `sudo apt-get install libpq-dev`
+	  
   `sudo easy_install psycopg2`
 
 
