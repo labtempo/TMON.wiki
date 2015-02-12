@@ -4,7 +4,7 @@
 
 * Instalar o postgres com o comando 
 
-   `sudo apt-get install postgresql`
+  `sudo apt-get install postgresql`
 
 
 * Instalar o servidor de eventos:
@@ -14,32 +14,32 @@
 
 * Instalar a API de interação em python com o servidor de eventos: 
 
- `sudo apt-get install python-pika`
+  `sudo apt-get install python-pika`
 
 * Istalar o django com o comando
 
-  sudo apt-get install python-django
+   `sudo apt-get install python-django`
 
 * Bibliotecas necessárias  para plotagem do grafo:
 
-      sudo apt-get install libgv-python 
-      sudo apt-get install graphviz-dev 
-      sudo apt-get install python-pip
-      sudo apt-get install python-matplotlib
-      sudo easy_install networkx
-      sudo easy_install pygraphviz
+      `sudo apt-get install libgv-python`
+      `sudo apt-get install graphviz-dev` 
+      `sudo apt-get install python-pip`
+      `sudo apt-get install python-matplotlib`
+      `sudo easy_install networkx`
+      `sudo easy_install pygraphviz`
 
 * Bibliotecas necessárias para conexão na base de dados:
   
-  sudo apt-get install libpq-dev	  
-  sudo easy_install psycopg2
+  `sudo apt-get install libpq-dev`	  
+  `sudo easy_install psycopg2`
 
 
 ` `
 ___
 ##Inicialização da interface WEB##
 
-*  *Mantenha o coletor ativo e ligado ao nó 0 (Zero), que é a sua base.*
+* *Mantenha o coletor ativo e ligado ao nó 0 (Zero), que é a sua base.*
 
 * Para a inicialização da interface web utilize o seguinte caminho em todas as etapas: 
 
@@ -49,9 +49,9 @@ ___
 
 * Em seguida execute, em janelas distintas, os seguintes comandos :
 	
-	` python WSNCollector.py serial@/dev/ttyUSB1:57600 0xee iris`
+    ` python WSNCollector.py serial@/dev/ttyUSB1:57600 0xee iris`
 
-	`python Sensornet.py`     
+    `python Sensornet.py`     
 
     `python manage.py runserver`  
 
