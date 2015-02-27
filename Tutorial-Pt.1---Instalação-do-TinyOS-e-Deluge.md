@@ -99,9 +99,12 @@ e depois
 
 * Agora vá ao diretório 
 
-`cd $TOSROOT/tools/tinyos/misc` e digite
+`cd $TOSROOT/tools/tinyos/misc` 
+
+e digite
 
 	 make 
+
 e depois 
 	
 	sudo make install
