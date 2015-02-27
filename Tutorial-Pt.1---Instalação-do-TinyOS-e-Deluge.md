@@ -49,7 +49,7 @@
 
 * Altere as permissões de acesso ao diretório do TinyOs digitando o comando:
 
-	 `sudo chown -R <usuario:usuario> /opt/tinyos-2.1.2`
+	 `sudo chown -R <usuario:grupo> /opt/tinyos-2.1.2`
 * Vá ao diretório pelo comando 
 
 	`cd /opt/tinyos-2.1.2/tos/lib/tosboot` 
