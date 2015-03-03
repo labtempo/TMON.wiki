@@ -189,3 +189,13 @@ Em terminais diferentes execute:
   
 (env)$ python manage.py runserver
   
+-------
+banco de dados
+-copiar o conteúdo do arquivo "banco_Tmon" 
+-servidor local (127.0.0.1)
+-definir senha
+-abrir um banco chamado Sensornet
+! - mudar usuário/senha nas variáveis de ambiente?
+-----
+!Lembrete!
+ colocar um screenshot da interface, para auxílio.
