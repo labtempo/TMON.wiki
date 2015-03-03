@@ -198,4 +198,5 @@ banco de dados
 ! - mudar usuário/senha nas variáveis de ambiente?
 -----
 !Lembrete!
- colocar um screenshot da interface, para auxílio.
+ - colocar um screenshot da interface, para auxílio.
+ - modificar wiki na parte de inicialização de interface web
