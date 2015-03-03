@@ -45,9 +45,9 @@
 
     `sudo apt-get install pgadmin3`
 
-* Configurando a base de dados postgres
+    #### Configurando a base de dados postgres:
 
-  * Setando a senha do usuário postgres (admin da base de dados)
+   * Setando a senha do usuário postgres (admin da base de dados)
 
     `sudo -u postgres psql`
 
@@ -57,74 +57,81 @@
     
     `sudo /etc/init.d/postgresql restart`
 
-* Afim de manter o funcionamento da interface web, invariavelmente da versão do django, instalaremos uma maquina virtual:
+    #### Conectando o banco de dados:
+
+* Abra o PgAdmin:
+
+* fasdasdf
+
+    #### Instalação do Virtual Env:
+
+* Afim de manter o funcionamento da interface web, invariavelmente da versão do django, instalaremos o virtual env:
     
->    sudo apt-get install mercurial python-dev python-numpy \
->    libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev \
->    libsdl1.2-dev  libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev
+    >    sudo apt-get install mercurial python-dev python-numpy \
+    >    libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev \
+    >    libsdl1.2-dev  libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev
 
 
-adicionaremos ainda os seguintes pacotes,
+   adicionaremos ainda os seguintes pacotes,
 
 
-    `sudo apt-get install libgv-python`
+  `sudo apt-get install libgv-python`
     
-    `sudo apt-get install libfreetype6-dev`
-    
-    `sudo apt-get install python-pip`
-    
-    `sudo apt-get install python-virtualenv`
+  `sudo apt-get install libfreetype6-dev`
+
+  `sudo apt-get install python-pip`
+
+  `sudo apt-get install python-virtualenv`
     
 
 * Instalado virtual env, partimos para a criação do ambiente propriamente dito:
  
+  `$ virtualenv env`
 
-`$ virtualenv env`
+  `$ source ./env/bin/activate`
 
-`$ source ./env/bin/activate`
+    * O primeiro comando irá criar o ambiente virtual na pasta "env" e o segundo irá executar esse ambiente, você deverá ver um __(env) $__ no prompt de comando, o que significa que vc está dentro do ambiente virtual. Para sair do ambiente virtual use:
 
-> * O primeiro comando irá criar o ambiente virtual na pasta "env" e o segundo irá executar esse ambiente, você deverá ver um __(env) $__ no prompt de comando, o que significa que vc está dentro do ambiente virtual. Para sair do ambiente virtual use:
-
->`  $ deactivate`
+  ` $ deactivate`
 
 * Os passos a seguir devem ser executados dentro do virtual env, por isso se não estiver dentro do virtualenv inicie com o comando:
 
->`$ source ./env/bin/activate`
+  `$ source ./env/bin/activate`
 
 * A partir deste momento podemos instalar os módulos python que desejamos dentre deste ambiente:
 
->`  (env)$ pip install Django==1.3`
+  `(env)$ pip install Django==1.3`
 
->`  (env)$ pip install django-bootstrap-toolkit`
+  `(env)$ pip install django-bootstrap-toolkit`
 
->`  (env)$ easy_install pil`
+  `(env)$ easy_install pil`
 
->`  (env)$ pip install pika`
+  `(env)$ pip install pika`
 
->`  (env)$ pip install numpy`
+  `(env)$ pip install numpy`
 
->`  (env)$ pip install networkx`
+  `(env)$ pip install networkx`
 
->`  (env)$ pip install pygraphviz`
+  `(env)$ pip install pygraphviz`
 
->`  (env)$ pip install PySDL2`
+  `(env)$ pip install PySDL2`
 
->`  (env)$ pip install pyserial`
+  `(env)$ pip install pyserial`
 
->`  (env)$ pip install psycopg2`
+  `(env)$ pip install psycopg2`
 
->`  (env)$ pip install pypq`
+  `(env)$ pip install pypq`
 
->`  (env)$ pip install matplotlib`
+  `(env)$ pip install matplotlib`
 
->`  (env)$ easy_install python-graph-core`
+  `(env)$ easy_install python-graph-core`
 
->`  (env)$ easy_install python-graph-dot`
+  `(env)$ easy_install python-graph-dot`
 
   
 * Instalação do pygame:
 
->`  (env)$ pip install hg+http://bitbucket.org/pygame/pygame`
+  `(env)$ pip install hg+http://bitbucket.org/pygame/pygame`
   
   
 
@@ -138,9 +145,13 @@ ___
 
 * Para a inicialização da interface web utilize o seguinte caminho em todas as etapas: 
 
-		 (env)$ cd TMON-master/SmartSystemMonitor
+  `$ virtualenv env`
 
-,onde  `TMON-master` é a pasta raiz que você anteriormente baixou do GitHub e dscompactou
+  `$ source ./env/bin/activate`
+
+  `(env)$ cd TMON-master/SmartSystemMonitor`
+
+,onde  **TMON-master** é a pasta raiz que você anteriormente baixou do GitHub e dscompactou
 
 * Em seguida execute, em janelas distintas, os seguintes comandos :
 	
