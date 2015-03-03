@@ -58,30 +58,30 @@
     `sudo /etc/init.d/postgresql restart`
 
 * Afim de manter o funcionamento da interface web, invariavelmente da versão do django, instalaremos uma maquina virtual:
-```     
-   sudo apt-get install mercurial python-dev python-numpy \
-   libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev \
-   libsdl1.2-dev  libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev
-```
-
-adicionaremos aindo os seguintes pacotes,
+    
+>    sudo apt-get install mercurial python-dev python-numpy \
+>    libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev \
+>    libsdl1.2-dev  libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev
 
 
->`sudo apt-get install libgv-python`
+adicionaremos ainda os seguintes pacotes,
+
+
+    `sudo apt-get install libgv-python`
     
->`sudo apt-get install libfreetype6-dev`
+    `sudo apt-get install libfreetype6-dev`
     
->`sudo apt-get install python-pip`
+    `sudo apt-get install python-pip`
     
->`sudo apt-get install python-virtualenv`
+    `sudo apt-get install python-virtualenv`
     
 
 * Instalado virtual env, partimos para a criação do ambiente propriamente dito:
  
 
->`$ virtualenv env`
+`$ virtualenv env`
 
->`$ source ./env/bin/activate`
+`$ source ./env/bin/activate`
 
 > * O primeiro comando irá criar o ambiente virtual na pasta "env" e o segundo irá executar esse ambiente, você deverá ver um __(env) $__ no prompt de comando, o que significa que vc está dentro do ambiente virtual. Para sair do ambiente virtual use:
 
