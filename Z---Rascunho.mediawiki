@@ -191,7 +191,7 @@ Em terminais diferentes execute:
   
 -------
 banco de dados
--copiar o conteúdo do arquivo "banco_Tmon" 
+-copiar o conteúdo do arquivo "Banco de Dados" que foi baixado junto ao TMON do Github
 -servidor local (127.0.0.1)
 -definir senha
 -abrir um banco chamado Sensornet
