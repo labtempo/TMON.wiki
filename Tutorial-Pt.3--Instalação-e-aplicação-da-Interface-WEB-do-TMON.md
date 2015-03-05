@@ -1,7 +1,7 @@
 
 ##Instalação voltada à interface WEB
 
-
+! Acessar a bashrc e adicionar /Tmon.../sharedlibs/.../src no python path!
 * Instalar o postgres com o comando 
 
   `sudo apt-get install postgresql`
@@ -61,7 +61,14 @@
 
 * Abra o PgAdmin:
 
-* fasdasdf
+* Conectar
+Nome    Sensornet/SmartSystemMonitor
+Host    127.0.0.1
+e coloque a sua senha.
+
+após isso, copiar o conteudo de Banco de Dados nos database de postgres e Sensornet
+
+------
 
     #### Instalação do Virtual Env:
 
