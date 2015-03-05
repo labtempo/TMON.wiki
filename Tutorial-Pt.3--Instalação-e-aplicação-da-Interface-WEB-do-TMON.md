@@ -1,7 +1,7 @@
 
 ##Instalação voltada à interface WEB
 
-! Acessar a bashrc e adicionar /Tmon.../sharedlibs/.../src no python path!
+! Acessar a bashrc e adicionar /Tmon.../sharedlibs/.../src e/home/tempo/env/lib/python2.7/site-packages no python path!
 * Instalar o postgres com o comando 
 
   `sudo apt-get install postgresql`
