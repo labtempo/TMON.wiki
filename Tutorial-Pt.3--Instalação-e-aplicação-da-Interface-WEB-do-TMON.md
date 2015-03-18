@@ -47,7 +47,7 @@
 
     #### Configurando a base de dados postgres:
 
-   * Setando a senha do usuário postgres (admin da base de dados)
+   * Setando a senha do usuário postgres (admin da base de dados). [Faça esse passo 2 vezes]
 
     `sudo -u postgres psql`
 
