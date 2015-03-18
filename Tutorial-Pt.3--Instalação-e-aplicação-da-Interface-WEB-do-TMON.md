@@ -62,15 +62,19 @@
 * Abra o PgAdmin:
 
 * Conectar
-Nome    Sensornet/SmartSystemMonitor
-Host    127.0.0.1
+
+Nome:    Sensornet
+
+Host:    127.0.0.1
+
 e coloque a sua senha.
 
 após isso, copiar o conteudo de Banco de Dados nos database de postgres e Sensornet
 
 ------
 
- #### Instalação do Virtual Env:
+
+####Instalação do Virtual Env:
 
 * Afim de manter o funcionamento da interface web, invariavelmente da versão do django, instalaremos o virtual env:
     
@@ -141,6 +145,17 @@ após isso, copiar o conteudo de Banco de Dados nos database de postgres e Senso
   `(env)$ pip install hg+http://bitbucket.org/pygame/pygame`
   
   
+-----
+
+* Digite o comando
+
+`sudo gedit ~/.bashrc`
+
+e substitua
+
+     export PYTHONPATH=$TOSROOT/support/sdk/python:$PYTHONPATH
+
+por
 
 
 
@@ -167,4 +182,3 @@ ___
     `(env)$ python Sensornet.py`     
 
     `(env)$ python manage.py runserver`  
-
