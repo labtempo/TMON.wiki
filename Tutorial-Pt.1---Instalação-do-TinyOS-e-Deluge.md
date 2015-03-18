@@ -116,6 +116,8 @@ _____________________________________________________________________________
 
 ###Instalar algum programa nos sensores:###
 
+* Pegar porta USB: sudo chown <usuario>:<grupo> /dev/ttyUSB*
+
 * Acessar a pasta onde está o programa desejado.
 	
 	 ( Ex.:cd  /opt/tinyos-2.1.2/apps/Blink/ )
@@ -127,7 +129,7 @@ _____________________________________________________________________________
      *         iris corresponde a placa onde o sensor irá rodar;
 
 		*         0 são os sensores;
-			*             Por convenção do laboratório,para maior facilidade de reconhecimento e organização, normalmente definiremos 0 como o coletor na base , múltiplos de 10 os roteadores e outros valores como os sensores em si.
+			*             Por convenção do laboratório,para maior facilidade de reconhecimento e organização, normalmente definiremos 0-9 como o coletor na base , múltiplos de 10 os transmissores e outros valores como os sensores.
 		*         Mib520 , é o tipo de base;
 		*         USB**0** , onde 0 - entrada e  1 -  saída .
 
