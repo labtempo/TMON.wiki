@@ -1,7 +1,7 @@
 
 ##Instalação voltada à interface WEB
 
-! Acessar a bashrc e adicionar /Tmon.../sharedlibs/.../src e/home/tempo/env/lib/python2.7/site-packages no python path!
+
 * Instalar o postgres com o comando 
 
   `sudo apt-get install postgresql`
@@ -47,7 +47,7 @@
 
     #### Configurando a base de dados postgres:
 
-   * Setando a senha do usuário postgres (admin da base de dados). [Faça esse passo 2 vezes]
+   * Setando a senha do usuário postgres (admin da base de dados). **[Faça esse passo 2 vezes]**
 
     `sudo -u postgres psql`
 
@@ -63,11 +63,11 @@
 
 * Conectar
 
-Nome:    Sensornet
+     > Nome:    Sensornet
 
-Host:    127.0.0.1
+     > Host:    127.0.0.1
 
-e coloque a sua senha.
+     > e coloque a sua senha escolhida anteriormente.
 
 após isso, copiar o conteudo de Banco de Dados nos database de postgres e Sensornet
 
@@ -153,11 +153,17 @@ após isso, copiar o conteudo de Banco de Dados nos database de postgres e Senso
 
 e substitua
 
-     export PYTHONPATH=$TOSROOT/support/sdk/python:$PYTHONPATH
+   >  export PYTHONPATH=$TOSROOT/support/sdk/python:$PYTHONPATH
 
 por
 
+   >  export PYTHONPATH=$TOSROOT/support/sdk/python:/<*endereço até a pasta TMON-master*>/TMON-master/SharedLibs/trunk/src:/<*endereço até a sua virtualenv*>/env/lib/python2.7/site-packages:$PYTHONPATH
 
+Preste atenção nos endereços adicionados ao PYTHONPATH
+
+* Dê o comando para carregar as alterações
+
+source ~/.bashrc
 
 
 ___
