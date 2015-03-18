@@ -116,7 +116,9 @@ _____________________________________________________________________________
 
 ###Instalar algum programa nos sensores:###
 
-* Pegar porta USB: sudo chown <usuario>:<grupo> /dev/ttyUSB*
+*Pegar porta USB: 
+
+`sudo chown <usuario>:<grupo> /dev/ttyUSB*`
 
 * Acessar a pasta onde está o programa desejado.
 	
@@ -126,10 +128,11 @@ _____________________________________________________________________________
 
  *   make iris install,0 mib520,/dev/ttyUSB0   , onde:
 
-     *         iris corresponde a placa onde o sensor irá rodar;
+     *    iris corresponde a placa onde o sensor irá rodar;
 
-		*         0 são os sensores;
-			*             Por convenção do laboratório,para maior facilidade de reconhecimento e organização, normalmente definiremos 0-9 como o coletor na base , múltiplos de 10 os transmissores e outros valores como os sensores.
-		*         Mib520 , é o tipo de base;
-		*         USB**0** , onde 0 - entrada e  1 -  saída .
+     *  0 seria o referencial da placa;
+		*             Por convenção do laboratório,para maior facilidade de reconhecimento e organização, normalmente definiremos de 0-9 como o coletor na base , múltiplos de 10 os transmissores e outros valores como os sensores.
+	*         Mib520 , é o tipo de base;
+	*         USB**0** , onde 0 - entrada e  1 -  saída .
+
 
