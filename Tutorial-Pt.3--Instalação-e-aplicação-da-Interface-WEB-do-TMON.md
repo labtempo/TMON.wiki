@@ -70,7 +70,7 @@ após isso, copiar o conteudo de Banco de Dados nos database de postgres e Senso
 
 ------
 
-    #### Instalação do Virtual Env:
+ #### Instalação do Virtual Env:
 
 * Afim de manter o funcionamento da interface web, invariavelmente da versão do django, instalaremos o virtual env:
     
