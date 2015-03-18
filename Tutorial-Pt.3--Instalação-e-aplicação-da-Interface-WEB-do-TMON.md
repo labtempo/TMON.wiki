@@ -63,13 +63,21 @@
 
 * Conectar
 
-     > Nome:    Sensornet
+     > Nome:    SmartSystemMonitor
 
-     > Host:    127.0.0.1
+     > Host:    (selecione aqui o IP para o seu Host, sendo 127.0.0.1 o localhost)
 
      > e coloque a sua senha escolhida anteriormente.
 
-após isso, copiar o conteudo de Banco de Dados nos database de postgres e Sensornet
+após isso, copiar o conteudo de Banco de Dados nos database de postgres e SmartSystemMonitor
+
+* Na pasta `\TMON-master\SmarSystemMonitor\` é preciso realizar algumas alterações em alguns arquivos:
+
+    * Em  `settings.py` , altere o PASSWORD e o HOST para os definidos como os do seu banco de dados;
+
+    * Em  `Shared.py` , altere o EVENT_SERVER para o seu host previamente definido.
+
+
 
 ------
 
@@ -164,7 +172,6 @@ Preste atenção nos endereços adicionados ao PYTHONPATH
 * Dê o comando para carregar as alterações
 
   `source ~/.bashrc`
-
 
 ___
 ##Inicialização da interface WEB##
