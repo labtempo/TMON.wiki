@@ -116,7 +116,7 @@ _____________________________________________________________________________
 
 ###Instalar algum programa nos sensores:###
 
-*Pegar porta USB: 
+* Pegar porta USB: 
 
 `sudo chown <usuario>:<grupo> /dev/ttyUSB*`
 
@@ -126,7 +126,7 @@ _____________________________________________________________________________
 
 * Usar o comando : 
 
- *   make iris install,0 mib520,/dev/ttyUSB0   , onde:
+ *   `make iris install,0 mib520,/dev/ttyUSB0`   , onde:
 
      *    iris corresponde a placa onde o sensor irá rodar;
 
