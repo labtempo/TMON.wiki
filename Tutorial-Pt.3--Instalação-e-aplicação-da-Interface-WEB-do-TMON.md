@@ -149,7 +149,7 @@ após isso, copiar o conteudo de Banco de Dados nos database de postgres e Senso
 
 * Digite o comando
 
-`sudo gedit ~/.bashrc`
+  `sudo gedit ~/.bashrc`
 
 e substitua
 
@@ -163,7 +163,7 @@ Preste atenção nos endereços adicionados ao PYTHONPATH
 
 * Dê o comando para carregar as alterações
 
-source ~/.bashrc
+  `source ~/.bashrc`
 
 
 ___
