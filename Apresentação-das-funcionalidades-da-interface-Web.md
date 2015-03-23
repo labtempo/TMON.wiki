@@ -7,7 +7,7 @@
 ![interface onde possibilita o usuário de obter uma análise detalhada, em relação as variáveis medidas, dentro de um intervalo de tempo estabelecido previamente](http://s16.postimg.org/n05h67t3p/tmon_dynamicview_form.png)
 
 
-    * Exemplo: vida útil da bateria, de 3 sensores ao longo do tempo.
+   * Exemplo: vida útil da bateria, de 3 sensores ao longo do tempo.
 
 
 ![Ex.:vida útil da bateria ao longo do tempo](http://s16.postimg.org/scubkch05/tmon_dynamicview.png)
