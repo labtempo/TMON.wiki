@@ -69,7 +69,7 @@
 
      > e coloque a sua senha escolhida anteriormente.
 
-após isso, copiar o conteudo de Banco de Dados nos database de postgres e SmartSystemMonitor
+após isso, copiar o conteudo do arquivo `Banco de Dados.txt` (localizado em /TMON-master/) nos database de *postgres* e *SmartSystemMonitor*. Para tal, no PgAdmin, ao clicar sobre um dos referidos database com o botão direito do mouse, selecione `CREATE script.` 
 
 * Na pasta `\TMON-master\SmarSystemMonitor\` é preciso realizar algumas alterações em alguns arquivos:
 
